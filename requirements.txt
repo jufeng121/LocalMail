@@ -1,0 +1,4 @@
+PySide6>=6.6.0
+keyring>=24.3.0
+msal>=1.28.0
+PySocks>=1.7.1
