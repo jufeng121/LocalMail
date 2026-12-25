@@ -62,4 +62,4 @@ def test_attachment_total_mb():
 def test_message_id_domain_matches_account():
     raw = build_rfc822(Draft(to=["a@example.org"], subject="x", body_text="y"), _account())
     msg = email.message_from_bytes(raw, policy=policy.default)
-    assert "qq.com" in msg["Message-ID"]
+    assert msg["Message-ID"].endswith("@" + _account().email.split("@")[-1] + ">")
