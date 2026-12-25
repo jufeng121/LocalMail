@@ -1,5 +1,9 @@
 # LocalMail · 多账户邮件客户端
 
+## [下载发行版](https://github.com/jufeng121/LocalMail/releases/latest)
+
+选择 **LocalMail-Windows.zip**。完整解压，保留 _internal 文件夹，打开 LocalMail.exe。点「添加账户」，选择服务商并输入邮箱地址。按提示使用邮箱授权码或完成 OAuth 授权，等待首次同步。请勿分享本机缓存或授权信息。
+
 Windows 桌面邮件客户端，采用 Python 和 PySide6。提供 QQ、163、Gmail 和 Outlook 的账户预设，支持统一收件箱、搜索、撰写和同步。
 
 ## 开发
